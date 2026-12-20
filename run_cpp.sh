@@ -2,7 +2,7 @@
 #set -x
 function run(){
 	CC=g++
-	CFLAGS=-O
+	CFLAGS="-O2 -std=c++17 -Wall -Wextra"
 	input_file=$1
 	shift # pull off first arg
 	args="$*"
